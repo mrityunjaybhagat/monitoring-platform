@@ -1,0 +1,5 @@
+.env
+*.log
+grafana-data/
+prometheus-data/
+alertmanager-data/
